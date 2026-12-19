@@ -116,6 +116,13 @@ Copy `dist/openamber-display-card.js` to `/config/www/` and add it as a dashboar
 
 ## Firmware versions
 
+Version 0.5 follows the display of OpenAmber **1.0.0**. With older firmware the dashboard still works,
+but newer settings show `-`, and three codes (F04, P01, P02) are not shown because 1.0.0 renamed
+their entities. Use v0.4.3 of this card if you stay on older firmware.
+
+Starting the flow calibration and forcing a defrost is only possible on the display itself: the
+firmware does not expose these buttons to Home Assistant.
+
 The pages are generated from `dashboard/openamber-display.yaml`. Entities are looked up by the
 names set in the OpenAmber firmware (`src/entities.js`, generated from the firmware). After a
 firmware update that renames entities:

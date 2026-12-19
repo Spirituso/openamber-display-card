@@ -427,10 +427,12 @@ button_card_templates:
         Verwarmen vermogen: Heating power
         Max compressorvermogen bij verwarmen: Max compressor power when heating
       oa_d4:
-        "TO08 - Temperatuurverschil Tuo-Tui te groot": "TO08 - Tuo-Tui temperature difference too high"
-        "TO09 - Geen flow bij draaiende compressor": "TO09 - No flow while the compressor runs"
-        "Het temperatuurverschil over de platenwisselaar (Tuo-Tui) bleef 60 seconden boven de grens (15 °C bij verwarmen en tapwater, 8 °C bij koelen). De regeling is gestopt. Controleer de flow (pomp, filter, lucht, kranen) en reset daarna de fout.": "The temperature difference across the plate heat exchanger (Tuo-Tui) stayed above the limit for 60 seconds (15 °C for heating and DHW, 8 °C for cooling). Control has stopped. Check the flow (pump, filter, air, valves), then reset the error."
-        "De flowschakelaar meldde geen flow terwijl de compressor draaide, langer dan de ingestelde vertraging. De regeling is gestopt. Controleer pomp P0, filter, lucht en de flowschakelaar en reset daarna de fout.": "The flow switch reported no flow while the compressor was running, for longer than the set delay. Control has stopped. Check pump P0, filter, air and the flow switch, then reset the error."
+        TO08 - Temperatuurverschil Tuo-Tui te groot: TO08 - Tuo-Tui temperature difference too high
+        TO09 - Geen flow bij draaiende compressor: TO09 - No flow while the compressor runs
+        ? Het temperatuurverschil over de platenwisselaar (Tuo-Tui) bleef 60 seconden boven de grens (15 °C bij verwarmen en tapwater, 8 °C bij koelen). De regeling is gestopt. Controleer de flow (pomp, filter, lucht, kranen) en reset daarna de fout.
+        : The temperature difference across the plate heat exchanger (Tuo-Tui) stayed above the limit for 60 seconds (15 °C for heating and DHW, 8 °C for cooling). Control has stopped. Check the flow (pump, filter, air, valves), then reset the error.
+        ? De flowschakelaar meldde geen flow terwijl de compressor draaide, langer dan de ingestelde vertraging. De regeling is gestopt. Controleer pomp P0, filter, lucht en de flowschakelaar en reset daarna de fout.
+        : The flow switch reported no flow while the compressor was running, for longer than the set delay. Control has stopped. Check pump P0, filter, air and the flow switch, then reset the error.
         Verschil met setpoint om compressor te starten: Difference to setpoint to start the compressor
         Verschil met setpoint om compressor te stoppen: Difference to setpoint to stop the compressor
         Schakel de compressor uit en laat alleen het backup-element werken: Switch off the compressor and run only the backup element
@@ -564,6 +566,80 @@ button_card_templates:
         Softstart: Soft start
         Staat stil: Idle
         De eerste meting verschijnt binnen een minuut: The first reading appears within a minute
+        Onderhoud: Maintenance
+        Flowkalibratie: Flow calibration
+        Meet het debiet per pompstand met het backup-element (compressor uit).: Measures the flow per pump speed with the backup element (compressor off).
+        Zet eerst de onderhoudsmodus aan via Algemeen.: Turn on maintenance mode under General first.
+        Debietbron: Flow source
+        Voor debiet, thermisch vermogen en COP: For flow, thermal power and COP
+        Externe flowsensor (GPIO): External flow sensor (GPIO)
+        Pompcurve (flowkalibratie): Pump curve (flow calibration)
+        Pompfeedback: Pump feedback
+        Kalibratie externe flowsensor: External flow sensor calibration
+        Pulsen per liter, alleen bij debietbron GPIO: Pulses per litre, only with flow source GPIO
+        Ruimtetemperatuur bron: Room temperature source
+        Bedrade Tr-sensor, Bluetooth-sensor of extern: Wired Tr sensor, Bluetooth sensor or external
+        Extern: External
+        Beveiliging: Protection
+        Maximale aanvoertemperatuur zone 1: Maximum supply temperature zone 1
+        Maximale aanvoertemperatuur zone 2: Maximum supply temperature zone 2
+        Harde grens, bijv. om vloerverwarming te beschermen: Hard limit, e.g. to protect floor heating
+        Harde grens voor de aanvoer van zone 2: Hard limit for the supply of zone 2
+        Ontdooien via tapwatervat: Defrost from DHW tank
+        Alleen als het cv-water te koud is om op te ontdooien: Only when the heating water is too cold to defrost on
+        Defrost: Defrost
+        Einde defrost: End of defrost
+        'Defrost: algemeen': 'Defrost: general'
+        Defrost controle: Defrost control
+        Wie bepaalt wanneer er ontdooid wordt: Who decides when to defrost
+        'De buitenunit regelt de defrosts dan niet meer zelf: OpenAmber bepaalt wanneer er ontdooid wordt.': 'The outdoor unit then no longer controls the defrosts itself: OpenAmber decides when to defrost.'
+        Minimaal interval: Minimum interval
+        Draaitijd tussen twee defrosts: Run time between two defrosts
+        Bron buitenvochtigheid: Outdoor humidity source
+        Bluetooth-sensor of extern: Bluetooth sensor or external
+        'Defrost: luchtvochtigheid': 'Defrost: humidity'
+        Buitenvochtigheid: Outdoor humidity
+        Huidige meting van de gekozen sensor: Current reading of the selected sensor
+        Geen meting: No reading
+        Drempel ijsteller: Ice counter threshold
+        Ontdooien bij zoveel ijsaangroei (0 = uit): Defrost at this much ice growth (0 = off)
+        Grens Tp ijsteller: Ice counter Tp limit
+        IJsteller telt alleen als Tp hieronder komt: Ice counter only counts with Tp below this
+        IJsteller: Ice counter
+        IJsaangroei sinds de laatste defrost: Ice growth since the last defrost
+        'Defrost: status': 'Defrost: status'
+        Nog geen trigger: No trigger yet
+        Draaitijd / interval: Run time / interval
+        Compressor-draaitijd sinds defrost: Compressor run time since defrost
+        Laatste defrostduur: Last defrost duration
+        Heet gas op de spoel, zonder voorfase: Hot gas on the coil, without pre-phase
+        Bewaken: Monitoring
+        'Bewaken: geen Ta of Tp': 'Monitoring: no Ta or Tp'
+        Defrost gewenst: Defrost wanted
+        Aangevraagd: Requested
+        Handmatig: Manual
+        Geblokkeerd: Blocked
+        'Geblokkeerd: slot buitenunit (30 min na defrost)': 'Blocked: outdoor unit lock (30 min after defrost)'
+        Ontdooien (buitenunit): Defrosting (outdoor unit)
+        Startlijn: Start line
+        Interval: Interval
+        'Fout: defrost startte niet': 'Error: defrost did not start'
+        TO10 - Defrost start timeout: TO10 - Defrost start timeout
+        TO11 - Aanvoertemperatuur zone te hoog: TO11 - Zone supply temperature too high
+        Buitenunit fw: Outdoor unit fw
+        ? De buitenunit startte geen defrost binnen 120 seconden nadat OpenAmber erom vroeg. De regeling is gestopt. Controleer de Modbus-verbinding met de buitenunit, of zet de defrost controle op Buitenunit, en reset daarna de fout.
+        : The outdoor unit did not start a defrost within 120 seconds after OpenAmber requested it. Control has stopped. Check the Modbus connection to the outdoor unit, or set the defrost control to Outdoor unit, then reset the error.
+        ? De aanvoertemperatuur van zone 1 of zone 2 bleef tijdens verwarmen 60 seconden boven de ingestelde maximale aanvoertemperatuur van die zone. De regeling is gestopt om bijvoorbeeld de vloerverwarming te beschermen. Controleer de stooklijn of het setpoint, de mengklep en de instellingen Maximale aanvoertemperatuur zone 1/2, en reset daarna de fout.
+        : The supply temperature of zone 1 or zone 2 stayed above the maximum supply temperature set for that zone for 60 seconds while heating. Control has stopped, for example to protect floor heating. Check the heating curve or the setpoint, the mixing valve and the settings Maximum supply temperature zone 1/2, then reset the error.
+        Lucht-: Humidity
+        vochtigheid: ''
+        Start-: Unit start
+        temperaturen unit: temperatures
+        Debiet: Flow
+        'Starten kan alleen op het display zelf: de firmware geeft de flowkalibratie niet door aan Home Assistant.': 'Can only be started on the display itself: the firmware does not expose the flow calibration to Home Assistant.'
+        'Defrost forceren kan alleen op het display zelf: de firmware geeft die knop niet door aan Home Assistant.': 'Forcing a defrost is only possible on the display itself: the firmware does not expose that button to Home Assistant.'
+        Flow-: Flow
+        kalibratie: calibration
       tab: home
       oa_g1:
         Home: Start
@@ -992,10 +1068,12 @@ button_card_templates:
         Cv-aanvoertemperatuur bij extern setpoint: Vorlauftemperatur bei externem Sollwert
         Verwarmen vermogen: Heizleistung
       oa_g4:
-        "TO08 - Temperatuurverschil Tuo-Tui te groot": "TO08 - Temperaturdifferenz Tuo-Tui zu groß"
-        "TO09 - Geen flow bij draaiende compressor": "TO09 - Kein Durchfluss bei laufendem Kompressor"
-        "Het temperatuurverschil over de platenwisselaar (Tuo-Tui) bleef 60 seconden boven de grens (15 °C bij verwarmen en tapwater, 8 °C bij koelen). De regeling is gestopt. Controleer de flow (pomp, filter, lucht, kranen) en reset daarna de fout.": "Die Temperaturdifferenz über den Plattenwärmetauscher (Tuo-Tui) lag 60 Sekunden über der Grenze (15 °C beim Heizen und bei Warmwasser, 8 °C beim Kühlen). Die Regelung ist gestoppt. Prüfe den Durchfluss (Pumpe, Filter, Luft, Hähne) und setze danach den Fehler zurück."
-        "De flowschakelaar meldde geen flow terwijl de compressor draaide, langer dan de ingestelde vertraging. De regeling is gestopt. Controleer pomp P0, filter, lucht en de flowschakelaar en reset daarna de fout.": "Der Strömungsschalter meldete keinen Durchfluss, während der Kompressor lief, länger als die eingestellte Verzögerung. Die Regelung ist gestoppt. Prüfe Pumpe P0, Filter, Luft und den Strömungsschalter und setze danach den Fehler zurück."
+        TO08 - Temperatuurverschil Tuo-Tui te groot: TO08 - Temperaturdifferenz Tuo-Tui zu groß
+        TO09 - Geen flow bij draaiende compressor: TO09 - Kein Durchfluss bei laufendem Kompressor
+        ? Het temperatuurverschil over de platenwisselaar (Tuo-Tui) bleef 60 seconden boven de grens (15 °C bij verwarmen en tapwater, 8 °C bij koelen). De regeling is gestopt. Controleer de flow (pomp, filter, lucht, kranen) en reset daarna de fout.
+        : Die Temperaturdifferenz über den Plattenwärmetauscher (Tuo-Tui) lag 60 Sekunden über der Grenze (15 °C beim Heizen und bei Warmwasser, 8 °C beim Kühlen). Die Regelung ist gestoppt. Prüfe den Durchfluss (Pumpe, Filter, Luft, Hähne) und setze danach den Fehler zurück.
+        ? De flowschakelaar meldde geen flow terwijl de compressor draaide, langer dan de ingestelde vertraging. De regeling is gestopt. Controleer pomp P0, filter, lucht en de flowschakelaar en reset daarna de fout.
+        : Der Strömungsschalter meldete keinen Durchfluss, während der Kompressor lief, länger als die eingestellte Verzögerung. Die Regelung ist gestoppt. Prüfe Pumpe P0, Filter, Luft und den Strömungsschalter und setze danach den Fehler zurück.
         Max compressorvermogen bij verwarmen: Max. Kompressorleistung beim Heizen
         Start delta (°C): Start-Delta (°C)
         Verschil met setpoint om compressor te starten: Abstand zum Sollwert für den Kompressorstart
@@ -1131,6 +1209,80 @@ button_card_templates:
         Softstart: Sanftanlauf
         Staat stil: Stillstand
         De eerste meting verschijnt binnen een minuut: Der erste Messwert erscheint innerhalb einer Minute
+        Onderhoud: Wartung
+        Flowkalibratie: Durchflusskalibrierung
+        Meet het debiet per pompstand met het backup-element (compressor uit).: Misst den Durchfluss je Pumpenstufe mit dem Heizstab (Kompressor aus).
+        Zet eerst de onderhoudsmodus aan via Algemeen.: Zuerst den Wartungsmodus unter Allgemein einschalten.
+        Debietbron: Durchflussquelle
+        Voor debiet, thermisch vermogen en COP: Für Durchfluss, thermische Leistung und COP
+        Externe flowsensor (GPIO): Externer Durchflusssensor (GPIO)
+        Pompcurve (flowkalibratie): Pumpenkennlinie (Durchflusskalibrierung)
+        Pompfeedback: Pumpen-Rückmeldung
+        Kalibratie externe flowsensor: Kalibrierung externer Durchflusssensor
+        Pulsen per liter, alleen bij debietbron GPIO: Impulse pro Liter, nur bei Durchflussquelle GPIO
+        Ruimtetemperatuur bron: Quelle Raumtemperatur
+        Bedrade Tr-sensor, Bluetooth-sensor of extern: Verdrahteter Tr-Fühler, Bluetooth-Sensor oder extern
+        Extern: Extern
+        Beveiliging: Schutz
+        Maximale aanvoertemperatuur zone 1: Maximale Vorlauftemperatur Zone 1
+        Maximale aanvoertemperatuur zone 2: Maximale Vorlauftemperatur Zone 2
+        Harde grens, bijv. om vloerverwarming te beschermen: Harte Grenze, z. B. zum Schutz der Fußbodenheizung
+        Harde grens voor de aanvoer van zone 2: Harte Grenze für den Vorlauf von Zone 2
+        Ontdooien via tapwatervat: Abtauen über Warmwasserspeicher
+        Alleen als het cv-water te koud is om op te ontdooien: Nur wenn das Heizwasser zum Abtauen zu kalt ist
+        Defrost: Abtauen
+        Einde defrost: Abtauende
+        'Defrost: algemeen': 'Abtauen: Allgemein'
+        Defrost controle: Abtausteuerung
+        Wie bepaalt wanneer er ontdooid wordt: Wer entscheidet, wann abgetaut wird
+        'De buitenunit regelt de defrosts dan niet meer zelf: OpenAmber bepaalt wanneer er ontdooid wordt.': 'Die Außeneinheit steuert das Abtauen dann nicht mehr selbst: OpenAmber entscheidet, wann abgetaut wird.'
+        Minimaal interval: Minimales Intervall
+        Draaitijd tussen twee defrosts: Laufzeit zwischen zwei Abtauvorgängen
+        Bron buitenvochtigheid: Quelle Außenfeuchte
+        Bluetooth-sensor of extern: Bluetooth-Sensor oder extern
+        'Defrost: luchtvochtigheid': 'Abtauen: Luftfeuchte'
+        Buitenvochtigheid: Außenfeuchte
+        Huidige meting van de gekozen sensor: Aktueller Messwert des gewählten Sensors
+        Geen meting: Kein Messwert
+        Drempel ijsteller: Schwelle Eiszähler
+        Ontdooien bij zoveel ijsaangroei (0 = uit): Abtauen bei so viel Eisansatz (0 = aus)
+        Grens Tp ijsteller: Tp-Grenze Eiszähler
+        IJsteller telt alleen als Tp hieronder komt: Eiszähler zählt nur, wenn Tp darunter liegt
+        IJsteller: Eiszähler
+        IJsaangroei sinds de laatste defrost: Eisansatz seit dem letzten Abtauen
+        'Defrost: status': 'Abtauen: Status'
+        Nog geen trigger: Noch kein Auslöser
+        Draaitijd / interval: Laufzeit / Intervall
+        Compressor-draaitijd sinds defrost: Kompressorlaufzeit seit dem Abtauen
+        Laatste defrostduur: Letzte Abtaudauer
+        Heet gas op de spoel, zonder voorfase: Heißgas auf dem Register, ohne Vorphase
+        Bewaken: Überwachen
+        'Bewaken: geen Ta of Tp': 'Überwachen: kein Ta oder Tp'
+        Defrost gewenst: Abtauen gewünscht
+        Aangevraagd: Angefordert
+        Handmatig: Manuell
+        Geblokkeerd: Gesperrt
+        'Geblokkeerd: slot buitenunit (30 min na defrost)': 'Gesperrt: Sperre Außeneinheit (30 min nach Abtauen)'
+        Ontdooien (buitenunit): Abtauen (Außeneinheit)
+        Startlijn: Startlinie
+        Interval: Intervall
+        'Fout: defrost startte niet': 'Fehler: Abtauen nicht gestartet'
+        TO10 - Defrost start timeout: TO10 - Zeitüberschreitung Abtaustart
+        TO11 - Aanvoertemperatuur zone te hoog: TO11 - Vorlauftemperatur Zone zu hoch
+        Buitenunit fw: Außeneinheit FW
+        ? De buitenunit startte geen defrost binnen 120 seconden nadat OpenAmber erom vroeg. De regeling is gestopt. Controleer de Modbus-verbinding met de buitenunit, of zet de defrost controle op Buitenunit, en reset daarna de fout.
+        : Die Außeneinheit hat innerhalb von 120 Sekunden nach der Anforderung durch OpenAmber kein Abtauen gestartet. Die Regelung ist gestoppt. Prüfe die Modbus-Verbindung zur Außeneinheit oder stelle die Abtausteuerung auf Außeneinheit und setze danach den Fehler zurück.
+        ? De aanvoertemperatuur van zone 1 of zone 2 bleef tijdens verwarmen 60 seconden boven de ingestelde maximale aanvoertemperatuur van die zone. De regeling is gestopt om bijvoorbeeld de vloerverwarming te beschermen. Controleer de stooklijn of het setpoint, de mengklep en de instellingen Maximale aanvoertemperatuur zone 1/2, en reset daarna de fout.
+        : Die Vorlauftemperatur von Zone 1 oder Zone 2 lag beim Heizen 60 Sekunden über der eingestellten maximalen Vorlauftemperatur dieser Zone. Die Regelung ist gestoppt, um zum Beispiel die Fußbodenheizung zu schützen. Prüfe die Heizkurve oder den Sollwert, den Mischer und die Einstellungen Maximale Vorlauftemperatur Zone 1/2 und setze danach den Fehler zurück.
+        Lucht-: Luft-
+        vochtigheid: feuchte
+        Start-: Start-
+        temperaturen unit: temperaturen
+        Debiet: Durchfluss
+        'Starten kan alleen op het display zelf: de firmware geeft de flowkalibratie niet door aan Home Assistant.': 'Starten geht nur am Display selbst: Die Firmware gibt die Durchflusskalibrierung nicht an Home Assistant weiter.'
+        'Defrost forceren kan alleen op het display zelf: de firmware geeft die knop niet door aan Home Assistant.': 'Abtauen erzwingen geht nur am Display selbst: Die Firmware gibt diese Taste nicht an Home Assistant weiter.'
+        Flow-: Durchfluss-
+        kalibratie: kalibrierung
       oa: |-
         [[[
         const num = (e, d = 1) => { const s = states[e]; const v = s ? parseFloat(s.state) : NaN; return isNaN(v) ? '-' : v.toFixed(d); };
@@ -1190,7 +1342,7 @@ button_card_templates:
         const NSTEP = (e, d) => `event.stopPropagation();const h=document.querySelector('home-assistant').hass;const s=h.states['${e}'];if(!s)return;const a=s.attributes;const p=a.step||1;let v=parseFloat(s.state)+(${d})*p;if(a.max!==undefined)v=Math.min(a.max,v);if(a.min!==undefined)v=Math.max(a.min,v);h.callService('number','set_value',{entity_id:'${e}',value:parseFloat((Math.round(v/p)*p).toFixed(4))})`;
         const stepBtn = (e, d, size) => `<div ${e ? `onclick="${NSTEP(e, d)}"` : ''} style="width:${S(size)};height:${S(size)};border-radius:50%;background:#E6F1FB;display:flex;align-items:center;justify-content:center;flex:none;cursor:${e ? 'pointer' : 'default'};pointer-events:auto"><ha-icon icon="mdi:${d < 0 ? 'minus' : 'plus'}" style="--mdc-icon-size:${S(24)};color:#185FA5;display:flex;pointer-events:none"></ha-icon></div>`;
         const tg = (e) => { const o = st(e) === 'on'; return `<div ${e ? `onclick="${CALL('switch', o ? 'turn_off' : 'turn_on', {entity_id: e})}"` : ''} style="position:relative;width:${S(60)};height:${S(32)};flex:none;border-radius:${S(16)};background:${o ? '#16A34A' : '#9CA3AF'};cursor:${e ? 'pointer' : 'default'};pointer-events:auto"><div style="${pos(o ? 32 : 4, 4, 24, 24)}border-radius:50%;background:#fff"></div></div>`; };
-        const sel = (e) => { const s = states[e]; const opts = s && s.attributes && Array.isArray(s.attributes.options) ? s.attributes.options : []; return `<select ${e ? '' : 'disabled'} onclick="event.stopPropagation()" onchange="${CALL('select', 'select_option', {entity_id: e}).replace('}', ',option:this.value}')}" style="width:${S(220)};height:${S(40)};font-size:${S(20)};font-family:inherit;border-radius:${S(8)};border:${S(1)} solid #D5DEE9;padding:0 ${S(8)};background:#fff;color:${DARK};pointer-events:auto;flex:none">${opts.length ? opts.map((o) => `<option value="${o}" ${s.state === o ? 'selected' : ''}>${o}</option>`).join('') : '<option>-</option>'}</select>`; };
+        const sel = (e, w, cf) => { const s = states[e]; const opts = s && s.attributes && Array.isArray(s.attributes.options) ? s.attributes.options : []; return `<select ${e ? '' : 'disabled'} onclick="event.stopPropagation()" onchange="${cf ? `if(this.value==='${cf[0]}'&&!confirm('${L(cf[1])}')){event.stopPropagation();this.value='${s ? s.state : ''}';return;}` : ''}${CALL('select', 'select_option', {entity_id: e}).replace('}', ',option:this.value}')}" style="width:${S(w || 220)};height:${S(40)};font-size:${S(20)};font-family:inherit;border-radius:${S(8)};border:${S(1)} solid #D5DEE9;padding:0 ${S(8)};background:#fff;color:${DARK};pointer-events:auto;flex:none">${opts.length ? opts.map((o) => `<option value="${o}" ${s.state === o ? 'selected' : ''}>${o}</option>`).join('') : '<option>-</option>'}</select>`; };
         const tm = (e) => { const v = st(e); const t = v && /^\d\d:\d\d/.test(v) ? v.slice(0, 5) : '-'; return `<div ${e ? `onclick="event.stopPropagation();${MI(e)}"` : ''} style="min-width:${S(96)};height:${S(40)};box-sizing:border-box;border-radius:${S(8)};border:${S(1)} solid #D5DEE9;background:#fff;display:flex;align-items:center;justify-content:center;font-size:${S(24)};color:${DARK};cursor:pointer;pointer-events:auto;flex:none;padding:0 ${S(10)}">${t}</div>`; };
         const rowBox = (inner, extra = '') => `<div style="flex:none;background:#fff;border:${S(1)} solid #D5DEE9;border-radius:${S(14)};padding:${S(9)} ${S(18)};${extra}">${inner}</div>`;
         const lr = (title, sub, ctl, dis) => rowBox(`<div style="display:flex;align-items:flex-start;gap:${S(14)}"><div style="flex:1;min-width:0"><div style="font-size:${S(24)};color:${DARK};font-weight:500;line-height:1.25">${title}</div>${sub ? `<div style="font-size:${S(20)};color:#6B7280;line-height:1.25;margin-top:${S(4)}">${sub}</div>` : ''}</div><div style="display:flex;align-items:center;gap:${S(8)};flex:none;opacity:${dis ? 0.4 : 1}">${ctl}</div></div>`);
@@ -1222,7 +1374,8 @@ button_card_templates:
           if (k === 'curve') return curve(r[1], r[2]);
           if (k === 'dhw') return dhwRow(r);
           if (k === 'sw') return lr(r[1], r[2], tg(e), !e);
-          if (k === 'sel') return lr(r[1], r[2], sel(e), !e);
+          if (k === 'sel') return lr(r[1], r[2], sel(e, r[4], r[5]), !e);
+          if (k === 'txt') return lr(r[1], r[2], `<div ${r[4] ? `onclick="event.stopPropagation();${MI(r[4])}"` : ''} style="font-size:${S(24)};color:${DARK};cursor:${r[4] ? 'pointer' : 'default'};pointer-events:auto">${e}</div>`);
           if (k === 'time') return lr(r[1], r[2], tm(e), !e);
           if (k === 'num') return lr(r[1], r[2], stepBtn(e, -1, 40) + `<div style="min-width:${S(96)};text-align:center;font-size:${S(24)};color:${DARK}">${e ? nfmt(e) : '-'}</div>` + stepBtn(e, 1, 40), !e);
           const s = e ? states[e] : null;
@@ -1330,7 +1483,7 @@ button_card_templates:
     - binary_sensor.openamber_storing_buitentemperatuursensor_f01
     - binary_sensor.openamber_storing_sensor_verdamper_condensor_f02
     - binary_sensor.openamber_storing_persgas_temperatuursensor_f03
-    - binary_sensor.openamber_storing_zuigas_temperatuursensor_f04
+    - binary_sensor.zentrale_openamber_storing_zuiggas_temperatuursensor_f04
     - binary_sensor.openamber_storing_zuiggas_druk_sensor_f05
     - binary_sensor.openamber_storing_persgas_druk_sensor_f06
     - binary_sensor.openamber_storing_hogedrukbeveiliging_f07
@@ -1362,8 +1515,8 @@ button_card_templates:
     - binary_sensor.openamber_storing_sensor_condensortemperatuur_tup_f18
     - binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_zone_1_f21
     - binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_zone_2_f22
-    - binary_sensor.openamber_bedrijfstroom_warmtepomp_p01
-    - binary_sensor.openamber_bedrijfstroom_warmtepomp_p02
+    - binary_sensor.zentrale_openamber_bedrijfsstroom_warmtepomp_p01
+    - binary_sensor.zentrale_openamber_bedrijfsstroom_warmtepomp_p02
     - binary_sensor.openamber_laag_drukverschil_p06
     - binary_sensor.openamber_compressor_voorverwarming_p07
     - binary_sensor.zentrale_openamber_compressor_geblokkeerd_door_buitentemperatuur_p11
@@ -1471,7 +1624,7 @@ button_card_templates:
     - switch.openamber_tapwater_schema_zondag
     - switch.zentrale_openamber_buitenunit_optimalisaties
     - switch.zentrale_openamber_eebus_ingeschakeld
-    - switch.zentrale_openamber_flow_sensor_aanwezig
+    - select.zentrale_openamber_debietbron
     - switch.zentrale_openamber_koelen_toegestaan
     - switch.zentrale_openamber_mengventiel_zone_1_aanwezig
     - switch.zentrale_openamber_mengventiel_zone_2_aanwezig
@@ -1490,6 +1643,26 @@ button_card_templates:
     - sensor.zentrale_openamber_free_psram
     - sensor.openamber_uptime
     - input_select.openamber_display_taal
+    - binary_sensor.zentrale_openamber_defrost_start_timeout
+    - binary_sensor.zentrale_openamber_aanvoertemperatuur_zone_te_hoog
+    - select.zentrale_openamber_defrost_controle
+    - select.zentrale_openamber_ruimtetemperatuur_bron
+    - select.zentrale_openamber_luchtvochtigheid_buiten_bron
+    - sensor.zentrale_openamber_luchtvochtigheid_buiten
+    - sensor.zentrale_openamber_debiet
+    - sensor.zentrale_openamber_buiten_unit_firmware_versie
+    - switch.zentrale_openamber_ontdooien_via_tapwatervat
+    - number.zentrale_openamber_maximale_aanvoertemperatuur_zone_1
+    - number.zentrale_openamber_maximale_aanvoertemperatuur_zone_2
+    - number.zentrale_openamber_defrost_minimaal_interval
+    - number.zentrale_openamber_defrost_drempel_ijsteller
+    - number.zentrale_openamber_defrost_ijsteller_grens_tp
+    - sensor.zentrale_openamber_defrost_status
+    - sensor.zentrale_openamber_defrost_laatste_trigger
+    - sensor.zentrale_openamber_defrost_laatste_defrostduur
+    - sensor.zentrale_openamber_defrost_draaitijd_sinds_defrost
+    - sensor.zentrale_openamber_defrost_interval
+    - sensor.zentrale_openamber_defrost_ijsteller
     styles:
       card:
       - padding: 0px
@@ -1658,6 +1831,7 @@ views:
         const heating = on('binary_sensor.openamber_warmtevraag') || val('sensor.openamber_compressor_frequentie') > 0 || (loop && !['Idle', 'unknown', 'unavailable'].includes(loop.state));
         const mode = coolDemand ? ['Koelen', 'mdi:snowflake', '#0072CE'] : heating ? ['Verwarmen', 'mdi:fire', '#F97316'] : ['Standby', 'mdi:power-sleep', '#B0B3B8'];
         const ring = (x, y, d, color, iconName, iconSize) => `<div style="${pos(x, y, d, d)}box-sizing:border-box;border:${S(2)} solid ${color};border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><ha-icon icon="${iconName}" style="--mdc-icon-size:${S(iconSize)};color:${color};display:flex"></ha-icon></div>`;
+        const oh = val('sensor.zentrale_openamber_luchtvochtigheid_buiten');
         const water = `
         <div style="${pos(28, 84, 474, 428)}background:${CARD};border-radius:${S(18)};overflow:hidden;${shadow}">
         ${I(26, 26, 24, '#0072CE', 'mdi:water')}
@@ -1694,8 +1868,9 @@ views:
         <div style="${pos(330, 16, 1, 54)}background:${LINE}"></div>
         <div onclick="${MI('sensor.openamber_buitentemperatuur_ta')}" style="${pos(331, 0, 143, 85)}cursor:pointer;pointer-events:auto">
         ${ring(6, 26, 34, '#0072CE', 'mdi:thermometer', 20)}
-        ${T(50, 13, 18, DARK, 700, 'Buiten')}
-        ${T(50, 40, 21, '#0072CE', 500, num('sensor.openamber_buitentemperatuur_ta') + '°C')}
+        ${T(50, isNaN(oh) ? 13 : 5, 18, DARK, 700, 'Buiten')}
+        ${T(50, isNaN(oh) ? 40 : 29, 21, '#0072CE', 500, num('sensor.openamber_buitentemperatuur_ta') + '°C')}
+        ${isNaN(oh) ? '' : I(50, 57, 18, '#0072CE', 'mdi:water-percent') + T(72, 56, 18, '#0072CE', 500, oh.toFixed(0) + '%')}
         </div>
         </div>
         </div>`;
@@ -1716,9 +1891,12 @@ views:
         const pwm = val('sensor.openamber_pomp_p0_pwm');
         const hz = val('sensor.openamber_compressor_frequentie');
         const defrost = on('binary_sensor.zentrale_openamber_ontdooien_actief') || on('binary_sensor.openamber_defrost');
+        const fsrc = (states['select.zentrale_openamber_debietbron'] || {}).state;
+        const fl = val('sensor.zentrale_openamber_debiet');
+        const flow = fsrc && !['Geen', 'unknown', 'unavailable'].includes(fsrc) ? ` / ${isNaN(fl) ? '-' : (fl * 60).toFixed(0)} l/h` : '';
         const tiles = [
         ['Fan', 'mdi:fan', rpm > 0, isNaN(rpm) ? '- RPM' : `${rpm.toFixed(0)} RPM`, 'sensor.openamber_fan_rpm'],
-        ['Pomp', 'mdi:water-pump', pwm > 0, pwm > 0 ? `${pwm.toFixed(0)}%` : 'UIT', 'sensor.openamber_pomp_p0_pwm'],
+        ['Pomp', 'mdi:water-pump', pwm > 0, (pwm > 0 ? `${pwm.toFixed(0)}%` : (variables.oa.L('UIT'))) + flow, 'sensor.openamber_pomp_p0_pwm'],
         ['Defrost', 'mdi:snowflake-melt', defrost, defrost ? 'AAN' : 'UIT', 'binary_sensor.openamber_defrost'],
         ['Compressor', 'mdi:heat-pump-outline', hz > 0, isNaN(hz) ? '- Hz' : `${hz.toFixed(0)} Hz`, 'sensor.openamber_compressor_frequentie'],
         ['Backup heater', 'mdi:fire', on('binary_sensor.openamber_verwarmingselement'), on('binary_sensor.openamber_verwarmingselement') ? 'AAN' : 'UIT', 'binary_sensor.openamber_verwarmingselement'],
@@ -2000,11 +2178,7 @@ views:
 
         const tiles = [
           ['Algemeen', 'mdi:wrench-cog', '/openamber-display/service-algemeen', false],
-          ['Ontluchten', 'mdi:weather-windy', '/openamber-display/service-ontluchten', true],
-          ['Buitenunit', 'mdi:heat-pump', '/openamber-display/service-buitenunit', true],
-          ['Pompen', 'mdi:water-pump', '/openamber-display/service-pompen', true],
-          ['3-weg klep', 'mdi:valve', '/openamber-display/service-klep', true],
-          ['Back-up', 'mdi:heating-coil', '/openamber-display/service-backup', true],
+          ['Onderhoud', 'mdi:toolbox-outline', '/openamber-display/service-onderhoud', false],
           ['EEPROM', 'mdi:memory', '/openamber-display/service-eeprom', false],
           ['Diagnose', 'mdi:stethoscope', '/openamber-display/service-diagnose', false],
           ['Foutmeldingen', 'mdi:alert-circle', '/openamber-display/service-fouten', false],
@@ -2073,7 +2247,7 @@ views:
           return `<div ${click} style="${pos(x, y1 + 92, 451.2, 50)}border-radius:${S(10)};background:${bg};color:${fg};font-size:${S(20)};display:flex;align-items:center;justify-content:center;cursor:${click ? 'pointer' : 'default'};pointer-events:auto;opacity:${maint ? 1 : 0.6}">${label}</div>`;
         };
         const b = btn(18, kort ? 'Stoppen (Kort)' : 'Kort (~10 min)', kort, E.DK, uitg) + btn(506.8, uitg ? 'Stoppen (Uitgebreid)' : 'Uitgebreid (~31 min)', uitg, E.DU, kort);
-        return panel + header('Ontluchten', '/openamber-display/service') + scroll(y1 + 150, hdr + hint + status + b);
+        return panel + header('Ontluchten', '/openamber-display/service-onderhoud', 'Onderhoud') + scroll(y1 + 150, hdr + hint + status + b);
 
         })());
         ]]]
@@ -2100,7 +2274,7 @@ views:
         const slider = `<input type="range" min="0" max="1000" step="1" value="${isNaN(fanv) ? 0 : fanv}" ${inMaint ? '' : 'disabled'} oninput="this.parentNode.querySelector('.v').textContent=this.value+' RPM'" onchange="${CALL('number', 'set_value', {entity_id: E.FANN}).replace('}', `,value:+this.value}`)}" style="${pos(18.8, 74, 902.4, 24)}margin:0;accent-color:#1F3B68;pointer-events:auto;cursor:pointer">`;
         const fanRow = box(2, 112, T(17, 8, 24, DARK, 500, 'Ventilator RPM') + `<div class="v" style="${pos(17, 8, 904)}text-align:right;font-size:${S(24)};color:${DARK};font-weight:500">${fanTxt}</div>` + T(17, 42, 20, '#6B7280', 400, 'Kies handmatig een ventilator RPM waarde (0-1000)') + slider);
         const rows = fanRow + swRow(124, 'Carterverwarming', 'Schakel de carterverwarming', E.CRK, inMaint) + swRow(210, 'Bodemplaat verwarming', 'Schakel de bodemplaatverwarming', E.BPS, inMaint);
-        return panel + header('Buitenunit', '/openamber-display/service') + scroll(296, rows);
+        return panel + header('Buitenunit', '/openamber-display/service-onderhoud', 'Onderhoud') + scroll(296, rows);
 
         })());
         ]]]
@@ -2127,7 +2301,7 @@ views:
         const slider = `<input type="range" min="0" max="100" step="1" value="${isNaN(pv) ? 0 : pv}" ${inMaint ? '' : 'disabled'} oninput="this.parentNode.querySelector('.v').textContent=this.value+' %'" onchange="${CALL('number', 'set_value', {entity_id: E.PWMN}).replace('}', `,value:1000-this.value*10}`)}" style="${pos(18.8, 74, 902.4, 24)}margin:0;accent-color:#1F3B68;pointer-events:auto;cursor:pointer">`;
         const pwmRow = box(96, 112, T(17, 8, 24, DARK, 500, 'P0 PWM') + `<div class="v" style="${pos(17, 8, 904)}text-align:right;font-size:${S(24)};color:${DARK};font-weight:500">${pTxt}</div>` + T(17, 42, 20, '#6B7280', 400, 'P0 Pomp PWM waarde') + slider);
         const rows = swRow(10, 'P0 pomp relais', 'Schakel P0 pomp', E.R0, inMaint) + pwmRow + swRow(218, 'P1 pomp relais', 'Schakel P1 pomp relais', E.R1, inMaint) + swRow(304, 'P2 pomp relais', 'Schakel P2 pomp relais', E.R2, inMaint) + swRow(390, 'SWW pomp relais', 'Schakel SWW pomp relais', E.RS, inMaint);
-        return panel + header('Pompen', '/openamber-display/service') + scroll(476, rows);
+        return panel + header('Pompen', '/openamber-display/service-onderhoud', 'Onderhoud') + scroll(476, rows);
 
         })());
         ]]]
@@ -2155,7 +2329,57 @@ views:
           return `<div ${click} style="${pos(x, 84, 432.2, 42)}border-radius:${S(8)};background:${active ? '#1F3B68' : '#E8ECF1'};color:${active ? '#fff' : '#4B5563'};font-size:${S(20)};display:flex;align-items:center;justify-content:center;cursor:${click ? 'pointer' : 'default'};pointer-events:auto;opacity:${inMaint ? 1 : 0.6}">${label}</div>`;
         };
         const row = box(2, 144, T(17, 8, 24, DARK, 500, 'Klepstand forceren') + T(17, 42, 20, '#6B7280', 400, 'Forceer de 3-weg klep tijdelijk naar CV/Koelen of Tapwater') + vb(17, 'CV/Koelen', hc, E.V3HC, E.V3DHW) + vb(471, 'Tapwater', dhw, E.V3DHW, E.V3HC));
-        return panel + header('3-weg klep', '/openamber-display/service') + scroll(156, row);
+        return panel + header('3-weg klep', '/openamber-display/service-onderhoud', 'Onderhoud') + scroll(156, row);
+
+        })());
+        ]]]
+  subview: true
+- title: Service – Flowkalibratie
+  path: service-flowkalibratie
+  icon: mdi:wrench-outline
+  type: panel
+  background: '#0A2747'
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: service
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        const f = parseFloat(variables.oa.st('sensor.zentrale_openamber_debiet'));
+        return variables.oa.SETP({t:'Flowkalibratie',b:'/openamber-display/service-onderhoud',c:'Onderhoud',rows:[['note','Meet het debiet per pompstand met het backup-element (compressor uit).'],['note','Starten kan alleen op het display zelf: de firmware geeft de flowkalibratie niet door aan Home Assistant.'],['sel','Debietbron','Voor debiet, thermisch vermogen en COP','select.zentrale_openamber_debietbron',360],['txt','Debiet','',isNaN(f) ? '-' : (f * 60).toFixed(0) + ' l/h','sensor.zentrale_openamber_debiet']]});
+
+        })());
+        ]]]
+  subview: true
+- title: Service – Onderhoud
+  path: service-onderhoud
+  icon: mdi:wrench-outline
+  type: panel
+  background: '#0A2747'
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: service
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        const {panel, header, tilesHtml, lockHint, maint} = variables.oa;
+        const tiles = [
+          ['Ontluchten', 'mdi:weather-windy', '/openamber-display/service-ontluchten', true],
+          ['Flow-<br>kalibratie', 'mdi:gauge', '/openamber-display/service-flowkalibratie', false],
+          ['Buitenunit', 'mdi:heat-pump', '/openamber-display/service-buitenunit', true],
+          ['Pompen', 'mdi:water-pump', '/openamber-display/service-pompen', true],
+          ['3-weg klep', 'mdi:valve', '/openamber-display/service-klep', true],
+          ['Back-up', 'mdi:heating-coil', '/openamber-display/service-backup', true],
+        ];
+        return panel + header('Onderhoudsmodus', '/openamber-display/service') + (maint ? '' : lockHint(134, 'Zet eerst de onderhoudsmodus aan via Algemeen.')) + tilesHtml(tiles, maint ? 140 : 170);
 
         })());
         ]]]
@@ -2178,7 +2402,7 @@ views:
         const {num,val,on,S,IMG,pos,T,TC,I,MI,NAV,DARK,LINE,CARD,shadow,E,maintOn,mainState,maint,inMaint,st,has,fx,onoff,panel,GO,CALL,header,scroll,box,WR,toggle,swRow,tilesHtml,table,lockHint} = variables.oa;
 
         const rows = swRow(2, 'Backup element', 'Schakel elektrisch backup element', E.BU, inMaint) + swRow(88, 'CV hybride backup relais', 'Schakel hybride backup relais', E.HYB, inMaint);
-        return panel + header('Back-up', '/openamber-display/service') + scroll(174, rows);
+        return panel + header('Back-up', '/openamber-display/service-onderhoud', 'Onderhoud') + scroll(174, rows);
 
         })());
         ]]]
@@ -2379,8 +2603,8 @@ views:
         return variables.oa.TR((() => {
 
         const {num,val,on,S,IMG,pos,T,TC,I,MI,NAV,DARK,LINE,CARD,shadow,E,maintOn,mainState,maint,inMaint,st,has,fx,onoff,panel,GO,CALL,header,scroll,box,WR,toggle,swRow,tilesHtml,table,lockHint} = variables.oa;
-        const ITEMS = [["P03 - Storing compressorstart", "De warmtepomp is geblokkeerd door een storing in de compressorstart.", "binary_sensor.openamber_storing_compressorstart_p03"], ["P05 - Storing compressor - hogedrukbeveiliging", "Als de persdruk meer dan 32 bar bedraagt wordt de compressor uitgeschakeld.", "binary_sensor.openamber_hogedrukbeveiliging_p05"], ["P08 - Storing sensor persgasdruk", "Storing sensor persgasdruk.", "binary_sensor.openamber_storing_sensor_persgasdruk_p08"], ["P09 - Storing sensor verdamper/condensor buitendeel", "Storing sensor verdamper/condensor buitendeel.", "binary_sensor.openamber_storing_sensor_verdamper_condensor_p09"], ["P10 - Voedingsspanning te hoog of te laag", "Voedingsspanning te hoog of te laag.", "binary_sensor.openamber_voedingsspanning_p10"], ["F01 - Storing buitentemperatuursensor", "Storing buitentemperatuursensor.", "binary_sensor.openamber_storing_buitentemperatuursensor_f01"], ["F02 - Storing sensor verdamper/condensor buitendeel", "Storing sensor verdamper/condensor buitendeel.", "binary_sensor.openamber_storing_sensor_verdamper_condensor_f02"], ["F03 - Storing persgas temp sensor", "Storing persgas temp sensor.", "binary_sensor.openamber_storing_persgas_temperatuursensor_f03"], ["F04 - Storing zuiggas temp sensor", "Storing zuiggas temp sensor.", "binary_sensor.openamber_storing_zuigas_temperatuursensor_f04"], ["F05 - Storing zuiggas druk sensor", "Storing zuiggas druk sensor.", "binary_sensor.openamber_storing_zuiggas_druk_sensor_f05"], ["F06 - Storing sensor persgasdruk", "Storing sensor persgasdruk.", "binary_sensor.openamber_storing_persgas_druk_sensor_f06"], ["F07 - Storing hogedrukbeveiliging", "Storing hogedrukbeveiliging.", "binary_sensor.openamber_storing_hogedrukbeveiliging_f07"], ["F09 - Storing ventilatormotor DC", "Storing ventilatormotor DC.", "binary_sensor.openamber_storing_ventilatormotor_dc_f09"], ["E01 - Communicatiestoring", "Communicatiestoring tussen printplaten en/of bedieningspaneel.", "binary_sensor.openamber_communicatiefout_pcb_e01"], ["E02 - Communicatiestoring", "Er is een communicatiestoring tussen beide printplaten in de warmtepomp.", "binary_sensor.openamber_storing_inverter_communicatie_e02"], ["E03 - Voedingsspanning", "De voedingsspanning is niet in orde.", "binary_sensor.openamber_bedrijfsstroom_warmtepomp_e03"], ["E04 - Overbelasting voedingsspanning", "Er is een overbelasting van de voedingsspanning.", "binary_sensor.openamber_bedrijfsstroom_warmtepomp_e04"], ["E05 - Probleem inverter PCB", "Er is een probleem met de inverter PCB.", "binary_sensor.openamber_storing_inverter_e05"], ["E06 - VDC-module voedingsspanning", "De voedingsspanning in de VDC-module (24 Volt-omvormer) is te hoog of te laag.", "binary_sensor.openamber_storing_vcd_module_e06"], ["E07 - Voedingsspanning te hoog of te laag", "Voedingsspanning te hoog of te laag.", "binary_sensor.openamber_storing_voedingsspanning_e07"], ["E08 - Storing EEPROM warmtepomp", "Storing EEPROM warmtepomp.", "binary_sensor.openamber_storing_eeprom_warmtepomp_e08"], ["F10 - Storing ventilatormotor DC", "Storing ventilatormotor DC.", "binary_sensor.openamber_storing_ventilatormotor_dc_f10"], ["TO01 - Pomp start timeout", "De pomp startte niet binnen de verwachte tijd. Controleer pompaansturing, relais, bedrijfstoestand en de flow (flow switch), omdat deze timeout op flow-detectie wordt bepaald.", "binary_sensor.zentrale_openamber_pomp_start_timeout"], ["TO02 - Compressor start timeout", "De compressor startte niet binnen de verwachte tijd. Controleer permissies, beveiligingen en startcondities.", "binary_sensor.zentrale_openamber_compressor_start_timeout"], ["TO03 - Pomp stop timeout", "De pomp stopte niet binnen de verwachte tijd. Controleer relaisstatus, besturingslogica en de flow (flow switch), omdat deze timeout op flow-detectie wordt bepaald.", "binary_sensor.zentrale_openamber_pomp_stop_timeout"], ["TO04 - 3-weg klep status fout", "De 3-weg klep bevindt zich niet in de verwachte stand (relaisterugmelding ontbreekt of temperatuurafwijking overschreden). Controleer klepaansturing, bedrading en klepmotor.", "binary_sensor.zentrale_openamber_3_weg_klep_status_fout"], ["TO05 - Modbus verbinding timeout", "De Modbus-communicatie met de binnen- of buitenunit kon niet worden hersteld binnen de verwachte tijd. Controleer bekabeling, voeding en Modbus-instellingen.", "binary_sensor.zentrale_openamber_modbus_verbinding_timeout"], ["TO06 - Binnenunit failsafe / herstart", "De binnenunit bevindt zich in failsafe of is herstart. Een of meer uitgangsregisters (1099-1113) wijken af van de verwachte status. De regeling is gestopt.", "binary_sensor.zentrale_openamber_binnenunit_failsafe_herstart_fout"], ["TO07 - Compressor onverwacht gestopt", "De buitenunit stopte de compressor zelf terwijl OpenAmber hem liet draaien. De regeling is gestopt. Controleer beveiligingen, voeding en de Modbus-verbinding met de buitenunit en reset daarna de fout.", "binary_sensor.zentrale_openamber_compressor_onverwacht_gestopt"], ["TO08 - Temperatuurverschil Tuo-Tui te groot", "Het temperatuurverschil over de platenwisselaar (Tuo-Tui) bleef 60 seconden boven de grens (15 °C bij verwarmen en tapwater, 8 °C bij koelen). De regeling is gestopt. Controleer de flow (pomp, filter, lucht, kranen) en reset daarna de fout.", "binary_sensor.zentrale_openamber_temperatuurverschil_tuo_tui_te_groot"], ["TO09 - Geen flow bij draaiende compressor", "De flowschakelaar meldde geen flow terwijl de compressor draaide, langer dan de ingestelde vertraging. De regeling is gestopt. Controleer pomp P0, filter, lucht en de flowschakelaar en reset daarna de fout.", "binary_sensor.zentrale_openamber_geen_flow_bij_draaiende_compressor"], ["F13 - Storing sensor ruimtetemperatuur", "Storing sensor ruimtetemperatuur.", "binary_sensor.zentrale_openamber_storing_sensor_ruimtetemperatuur_f13"], ["B01 - Geen meting BLE-ruimtesensor", "De gekozen BLE-ruimtesensor heeft 10 minuten geen meting gestuurd. Controleer de batterij en het bereik van de sensor.", "binary_sensor.zentrale_openamber_geen_meting_ble_ruimtesensor_b01"], ["F14 - Storing sensor tapwatertemperatuur", "Storing sensor tapwatertemperatuur.", "binary_sensor.zentrale_openamber_storing_sensor_tapwatertemperatuur_f14"], ["F15 - Storing sensor cv-aanvoertemperatuur", "Storing sensor cv-aanvoertemperatuur.", "binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_f15"], ["F16 - Storing sensor aanvoertemperatuur Tuo", "Storing sensor aanvoertemperatuur Tuo.", "binary_sensor.openamber_storing_sensor_aanvoertemperatuur_tuo_f16"], ["F17 - Storing sensor retourtemperatuur Tui", "Storing sensor retourtemperatuur Tui.", "binary_sensor.openamber_storing_sensor_retourtemperatuur_tui_f17"], ["F18 - Storing sensor condensortemperatuur Tup", "Storing sensor condensortemperatuur Tup.", "binary_sensor.openamber_storing_sensor_condensortemperatuur_tup_f18"], ["F21 - Storing sensor cv-aanvoertemperatuur zone 1", "Storing sensor cv-aanvoertemperatuur zone 1.", "binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_zone_1_f21"], ["F22 - Storing sensor cv-aanvoertemperatuur zone 2", "Storing sensor cv-aanvoertemperatuur zone 2.", "binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_zone_2_f22"]];
-        const TO = ["binary_sensor.zentrale_openamber_pomp_start_timeout", "binary_sensor.zentrale_openamber_compressor_start_timeout", "binary_sensor.zentrale_openamber_pomp_stop_timeout", "binary_sensor.zentrale_openamber_3_weg_klep_status_fout", "binary_sensor.zentrale_openamber_modbus_verbinding_timeout", "binary_sensor.zentrale_openamber_binnenunit_failsafe_herstart_fout", "binary_sensor.zentrale_openamber_compressor_onverwacht_gestopt", "binary_sensor.zentrale_openamber_temperatuurverschil_tuo_tui_te_groot", "binary_sensor.zentrale_openamber_geen_flow_bij_draaiende_compressor"];
+        const ITEMS = [["P03 - Storing compressorstart", "De warmtepomp is geblokkeerd door een storing in de compressorstart.", "binary_sensor.openamber_storing_compressorstart_p03"], ["P05 - Storing compressor - hogedrukbeveiliging", "Als de persdruk meer dan 32 bar bedraagt wordt de compressor uitgeschakeld.", "binary_sensor.openamber_hogedrukbeveiliging_p05"], ["P08 - Storing sensor persgasdruk", "Storing sensor persgasdruk.", "binary_sensor.openamber_storing_sensor_persgasdruk_p08"], ["P09 - Storing sensor verdamper/condensor buitendeel", "Storing sensor verdamper/condensor buitendeel.", "binary_sensor.openamber_storing_sensor_verdamper_condensor_p09"], ["P10 - Voedingsspanning te hoog of te laag", "Voedingsspanning te hoog of te laag.", "binary_sensor.openamber_voedingsspanning_p10"], ["F01 - Storing buitentemperatuursensor", "Storing buitentemperatuursensor.", "binary_sensor.openamber_storing_buitentemperatuursensor_f01"], ["F02 - Storing sensor verdamper/condensor buitendeel", "Storing sensor verdamper/condensor buitendeel.", "binary_sensor.openamber_storing_sensor_verdamper_condensor_f02"], ["F03 - Storing persgas temp sensor", "Storing persgas temp sensor.", "binary_sensor.openamber_storing_persgas_temperatuursensor_f03"], ["F04 - Storing zuiggas temp sensor", "Storing zuiggas temp sensor.", "binary_sensor.zentrale_openamber_storing_zuiggas_temperatuursensor_f04"], ["F05 - Storing zuiggas druk sensor", "Storing zuiggas druk sensor.", "binary_sensor.openamber_storing_zuiggas_druk_sensor_f05"], ["F06 - Storing sensor persgasdruk", "Storing sensor persgasdruk.", "binary_sensor.openamber_storing_persgas_druk_sensor_f06"], ["F07 - Storing hogedrukbeveiliging", "Storing hogedrukbeveiliging.", "binary_sensor.openamber_storing_hogedrukbeveiliging_f07"], ["F09 - Storing ventilatormotor DC", "Storing ventilatormotor DC.", "binary_sensor.openamber_storing_ventilatormotor_dc_f09"], ["E01 - Communicatiestoring", "Communicatiestoring tussen printplaten en/of bedieningspaneel.", "binary_sensor.openamber_communicatiefout_pcb_e01"], ["E02 - Communicatiestoring", "Er is een communicatiestoring tussen beide printplaten in de warmtepomp.", "binary_sensor.openamber_storing_inverter_communicatie_e02"], ["E03 - Voedingsspanning", "De voedingsspanning is niet in orde.", "binary_sensor.openamber_bedrijfsstroom_warmtepomp_e03"], ["E04 - Overbelasting voedingsspanning", "Er is een overbelasting van de voedingsspanning.", "binary_sensor.openamber_bedrijfsstroom_warmtepomp_e04"], ["E05 - Probleem inverter PCB", "Er is een probleem met de inverter PCB.", "binary_sensor.openamber_storing_inverter_e05"], ["E06 - VDC-module voedingsspanning", "De voedingsspanning in de VDC-module (24 Volt-omvormer) is te hoog of te laag.", "binary_sensor.openamber_storing_vcd_module_e06"], ["E07 - Voedingsspanning te hoog of te laag", "Voedingsspanning te hoog of te laag.", "binary_sensor.openamber_storing_voedingsspanning_e07"], ["E08 - Storing EEPROM warmtepomp", "Storing EEPROM warmtepomp.", "binary_sensor.openamber_storing_eeprom_warmtepomp_e08"], ["F10 - Storing ventilatormotor DC", "Storing ventilatormotor DC.", "binary_sensor.openamber_storing_ventilatormotor_dc_f10"], ["TO01 - Pomp start timeout", "De pomp startte niet binnen de verwachte tijd. Controleer pompaansturing, relais, bedrijfstoestand en de flow (flow switch), omdat deze timeout op flow-detectie wordt bepaald.", "binary_sensor.zentrale_openamber_pomp_start_timeout"], ["TO02 - Compressor start timeout", "De compressor startte niet binnen de verwachte tijd. Controleer permissies, beveiligingen en startcondities.", "binary_sensor.zentrale_openamber_compressor_start_timeout"], ["TO03 - Pomp stop timeout", "De pomp stopte niet binnen de verwachte tijd. Controleer relaisstatus, besturingslogica en de flow (flow switch), omdat deze timeout op flow-detectie wordt bepaald.", "binary_sensor.zentrale_openamber_pomp_stop_timeout"], ["TO04 - 3-weg klep status fout", "De 3-weg klep bevindt zich niet in de verwachte stand (relaisterugmelding ontbreekt of temperatuurafwijking overschreden). Controleer klepaansturing, bedrading en klepmotor.", "binary_sensor.zentrale_openamber_3_weg_klep_status_fout"], ["TO05 - Modbus verbinding timeout", "De Modbus-communicatie met de binnen- of buitenunit kon niet worden hersteld binnen de verwachte tijd. Controleer bekabeling, voeding en Modbus-instellingen.", "binary_sensor.zentrale_openamber_modbus_verbinding_timeout"], ["TO06 - Binnenunit failsafe / herstart", "De binnenunit bevindt zich in failsafe of is herstart. Een of meer uitgangsregisters (1099-1113) wijken af van de verwachte status. De regeling is gestopt.", "binary_sensor.zentrale_openamber_binnenunit_failsafe_herstart_fout"], ["TO07 - Compressor onverwacht gestopt", "De buitenunit stopte de compressor zelf terwijl OpenAmber hem liet draaien. De regeling is gestopt. Controleer beveiligingen, voeding en de Modbus-verbinding met de buitenunit en reset daarna de fout.", "binary_sensor.zentrale_openamber_compressor_onverwacht_gestopt"], ["TO08 - Temperatuurverschil Tuo-Tui te groot", "Het temperatuurverschil over de platenwisselaar (Tuo-Tui) bleef 60 seconden boven de grens (15 °C bij verwarmen en tapwater, 8 °C bij koelen). De regeling is gestopt. Controleer de flow (pomp, filter, lucht, kranen) en reset daarna de fout.", "binary_sensor.zentrale_openamber_temperatuurverschil_tuo_tui_te_groot"], ["TO09 - Geen flow bij draaiende compressor", "De flowschakelaar meldde geen flow terwijl de compressor draaide, langer dan de ingestelde vertraging. De regeling is gestopt. Controleer pomp P0, filter, lucht en de flowschakelaar en reset daarna de fout.", "binary_sensor.zentrale_openamber_geen_flow_bij_draaiende_compressor"], ["TO10 - Defrost start timeout", "De buitenunit startte geen defrost binnen 120 seconden nadat OpenAmber erom vroeg. De regeling is gestopt. Controleer de Modbus-verbinding met de buitenunit, of zet de defrost controle op Buitenunit, en reset daarna de fout.", "binary_sensor.zentrale_openamber_defrost_start_timeout"], ["TO11 - Aanvoertemperatuur zone te hoog", "De aanvoertemperatuur van zone 1 of zone 2 bleef tijdens verwarmen 60 seconden boven de ingestelde maximale aanvoertemperatuur van die zone. De regeling is gestopt om bijvoorbeeld de vloerverwarming te beschermen. Controleer de stooklijn of het setpoint, de mengklep en de instellingen Maximale aanvoertemperatuur zone 1/2, en reset daarna de fout.", "binary_sensor.zentrale_openamber_aanvoertemperatuur_zone_te_hoog"], ["F13 - Storing sensor ruimtetemperatuur", "Storing sensor ruimtetemperatuur.", "binary_sensor.zentrale_openamber_storing_sensor_ruimtetemperatuur_f13"], ["B01 - Geen meting BLE-ruimtesensor", "De gekozen BLE-ruimtesensor heeft 10 minuten geen meting gestuurd. Controleer de batterij en het bereik van de sensor.", "binary_sensor.zentrale_openamber_geen_meting_ble_ruimtesensor_b01"], ["F14 - Storing sensor tapwatertemperatuur", "Storing sensor tapwatertemperatuur.", "binary_sensor.zentrale_openamber_storing_sensor_tapwatertemperatuur_f14"], ["F15 - Storing sensor cv-aanvoertemperatuur", "Storing sensor cv-aanvoertemperatuur.", "binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_f15"], ["F16 - Storing sensor aanvoertemperatuur Tuo", "Storing sensor aanvoertemperatuur Tuo.", "binary_sensor.openamber_storing_sensor_aanvoertemperatuur_tuo_f16"], ["F17 - Storing sensor retourtemperatuur Tui", "Storing sensor retourtemperatuur Tui.", "binary_sensor.openamber_storing_sensor_retourtemperatuur_tui_f17"], ["F18 - Storing sensor condensortemperatuur Tup", "Storing sensor condensortemperatuur Tup.", "binary_sensor.openamber_storing_sensor_condensortemperatuur_tup_f18"], ["F21 - Storing sensor cv-aanvoertemperatuur zone 1", "Storing sensor cv-aanvoertemperatuur zone 1.", "binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_zone_1_f21"], ["F22 - Storing sensor cv-aanvoertemperatuur zone 2", "Storing sensor cv-aanvoertemperatuur zone 2.", "binary_sensor.zentrale_openamber_storing_sensor_cv_aanvoertemperatuur_zone_2_f22"]];
+        const TO = ["binary_sensor.zentrale_openamber_pomp_start_timeout", "binary_sensor.zentrale_openamber_compressor_start_timeout", "binary_sensor.zentrale_openamber_pomp_stop_timeout", "binary_sensor.zentrale_openamber_3_weg_klep_status_fout", "binary_sensor.zentrale_openamber_modbus_verbinding_timeout", "binary_sensor.zentrale_openamber_binnenunit_failsafe_herstart_fout", "binary_sensor.zentrale_openamber_compressor_onverwacht_gestopt", "binary_sensor.zentrale_openamber_temperatuurverschil_tuo_tui_te_groot", "binary_sensor.zentrale_openamber_geen_flow_bij_draaiende_compressor", "binary_sensor.zentrale_openamber_defrost_start_timeout", "binary_sensor.zentrale_openamber_aanvoertemperatuur_zone_te_hoog"];
 
         const listCard = (title, color, items, emptyTxt, resetBtn) => {
           const act = items.filter((i) => st(i[2]) === 'on');
@@ -2439,7 +2663,7 @@ views:
         return variables.oa.TR((() => {
 
         const {num,val,on,S,IMG,pos,T,TC,I,MI,NAV,DARK,LINE,CARD,shadow,E,maintOn,mainState,maint,inMaint,st,has,fx,onoff,panel,GO,CALL,header,scroll,box,WR,toggle,swRow,tilesHtml,table,lockHint} = variables.oa;
-        const ITEMS = [["P01 - Bedrijfstroom warmtepomp", "De eerste keer wordt de normale werking van de warmtepomp na 5 minuten automatisch hervat.", "binary_sensor.openamber_bedrijfstroom_warmtepomp_p01"], ["P02 - Bedrijfstroom warmtepomp", "De eerste keer wordt de normale werking van de warmtepomp na 5 minuten automatisch hervat. Als dezelfde storing binnen een bepaalde tijd drie keer optreedt, wordt de warmtepomp geblokkeerd en moet worden herstart.", "binary_sensor.openamber_bedrijfstroom_warmtepomp_p02"], ["P06 - Storing compressor - laag drukverschil", "De compressorfrequentie zal worden begrensd. De druk zal hierdoor zakken en een normale werking wordt voortgezet.", "binary_sensor.openamber_laag_drukverschil_p06"], ["P07 - Compressor voorverwarming", "De compressor wordt voorverwarmd om te kunnen starten. Het zal maximaal 30 minuten duren voordat de compressor op bedrijfstemperatuur is. Daarna zal deze storing vanzelf verdwijnen en zal de compressor starten.", "binary_sensor.openamber_compressor_voorverwarming_p07"], ["P11 - Compressor geblokkeerd door buitentemperatuur", "De buitenunit laat de compressor niet draaien bij deze buitentemperatuur (Ta). Bij verwarmen gebeurt dit onder ongeveer -25°C en boven 46°C. De compressor start weer zodra Ta binnen het werkgebied valt.", "binary_sensor.zentrale_openamber_compressor_geblokkeerd_door_buitentemperatuur_p11"], ["P13 - Storing compressor - laag drukverschil", "Toerental compressor wordt verlaagd. Als dezelfde storing binnen een bepaalde tijd drie keer optreedt, wordt de warmtepomp geblokkeerd en moet worden herstart.", "binary_sensor.openamber_laag_drukverschil_p13"], ["Communicatie-failsafe binnenunit", "Communicatie-failsafe binnenunit actief.", "binary_sensor.zentrale_openamber_communicatie_failsafe_binnenunit"], ["EEPROM-fout binnenunit", "EEPROM- of statusfout binnenunit.", "binary_sensor.zentrale_openamber_eeprom_fout_binnenunit"], ["Pompterugmelding P0 alarm", "Alarm pompterugmelding P0.", "binary_sensor.zentrale_openamber_pompterugmelding_p0_alarm"]];
+        const ITEMS = [["P01 - Bedrijfstroom warmtepomp", "De eerste keer wordt de normale werking van de warmtepomp na 5 minuten automatisch hervat.", "binary_sensor.zentrale_openamber_bedrijfsstroom_warmtepomp_p01"], ["P02 - Bedrijfstroom warmtepomp", "De eerste keer wordt de normale werking van de warmtepomp na 5 minuten automatisch hervat. Als dezelfde storing binnen een bepaalde tijd drie keer optreedt, wordt de warmtepomp geblokkeerd en moet worden herstart.", "binary_sensor.zentrale_openamber_bedrijfsstroom_warmtepomp_p02"], ["P06 - Storing compressor - laag drukverschil", "De compressorfrequentie zal worden begrensd. De druk zal hierdoor zakken en een normale werking wordt voortgezet.", "binary_sensor.openamber_laag_drukverschil_p06"], ["P07 - Compressor voorverwarming", "De compressor wordt voorverwarmd om te kunnen starten. Het zal maximaal 30 minuten duren voordat de compressor op bedrijfstemperatuur is. Daarna zal deze storing vanzelf verdwijnen en zal de compressor starten.", "binary_sensor.openamber_compressor_voorverwarming_p07"], ["P11 - Compressor geblokkeerd door buitentemperatuur", "De buitenunit laat de compressor niet draaien bij deze buitentemperatuur (Ta). Bij verwarmen gebeurt dit onder ongeveer -25°C en boven 46°C. De compressor start weer zodra Ta binnen het werkgebied valt.", "binary_sensor.zentrale_openamber_compressor_geblokkeerd_door_buitentemperatuur_p11"], ["P13 - Storing compressor - laag drukverschil", "Toerental compressor wordt verlaagd. Als dezelfde storing binnen een bepaalde tijd drie keer optreedt, wordt de warmtepomp geblokkeerd en moet worden herstart.", "binary_sensor.openamber_laag_drukverschil_p13"], ["Communicatie-failsafe binnenunit", "Communicatie-failsafe binnenunit actief.", "binary_sensor.zentrale_openamber_communicatie_failsafe_binnenunit"], ["EEPROM-fout binnenunit", "EEPROM- of statusfout binnenunit.", "binary_sensor.zentrale_openamber_eeprom_fout_binnenunit"], ["Pompterugmelding P0 alarm", "Alarm pompterugmelding P0.", "binary_sensor.zentrale_openamber_pompterugmelding_p0_alarm"]];
 
         const listCard = (title, color, items, emptyTxt, resetBtn) => {
           const act = items.filter((i) => st(i[2]) === 'on');
@@ -2573,7 +2797,7 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Opties',b:'/openamber-display/instellingen-general',c:'Algemeen',rows:[['sw','Flow sensor aanwezig','Gebruik de flowsensor voor flow en energie-berekeningen','switch.zentrale_openamber_flow_sensor_aanwezig'],['num','Flow sensor kalibratie','Aantal pulses per liter voor de flowsensor','number.zentrale_openamber_flow_sensor_calibration']]});
+        return variables.oa.SETP({t:'Opties',b:'/openamber-display/instellingen-general',c:'Algemeen',rows:[['sel','Debietbron','Voor debiet, thermisch vermogen en COP','select.zentrale_openamber_debietbron',360],['num','Kalibratie externe flowsensor','Pulsen per liter, alleen bij debietbron GPIO','number.zentrale_openamber_flow_sensor_calibration']]});
 
         })());
         ]]]
@@ -2733,7 +2957,7 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Algemeen',b:'/openamber-display/instellingen-thermostat',c:'Thermostaat',rows:[['sel','Thermostaat bron','Kies intern of extern thermostaatsignaal','select.openamber_thermostaat_keuze'],['num','Standaard setpoint verwarmen','Setpoint verwarmen na herstart',null],['num','Standaard setpoint koelen','Setpoint koelen na herstart',null]]});
+        return variables.oa.SETP({t:'Algemeen',b:'/openamber-display/instellingen-thermostat',c:'Thermostaat',rows:[['sel','Thermostaat bron','Kies intern of extern thermostaatsignaal','select.openamber_thermostaat_keuze'],['sel','Ruimtetemperatuur bron','Bedrade Tr-sensor, Bluetooth-sensor of extern','select.zentrale_openamber_ruimtetemperatuur_bron'],['num','Standaard setpoint verwarmen','Setpoint verwarmen na herstart',null],['num','Standaard setpoint koelen','Setpoint koelen na herstart',null]]});
 
         })());
         ]]]
@@ -2953,7 +3177,7 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Verwarmen',b:'/openamber-display/instellingen',c:'Instellingen',tiles:[['Algemeen','mdi:cog-outline','/openamber-display/instellingen-heating-algemeen',null],['Stooklijn Zone 1','mdi:chart-bell-curve-cumulative','/openamber-display/instellingen-heating-stooklijn',null],['Stooklijn Zone 2','mdi:chart-bell-curve-cumulative','/openamber-display/instellingen-heating-stooklijn-z2',null],['Start/stop','mdi:play-pause','/openamber-display/instellingen-heating-start-stop',null],['Noodbedrijf','mdi:alert','/openamber-display/instellingen-heating-noodbedrijf',null]]});
+        return variables.oa.SETP({t:'Verwarmen',b:'/openamber-display/instellingen',c:'Instellingen',tiles:[['Algemeen','mdi:cog-outline','/openamber-display/instellingen-heating-algemeen',null],['Stooklijn Zone 1','mdi:chart-bell-curve-cumulative','/openamber-display/instellingen-heating-stooklijn',null],['Stooklijn Zone 2','mdi:chart-bell-curve-cumulative','/openamber-display/instellingen-heating-stooklijn-z2',null],['Start/stop','mdi:play-pause','/openamber-display/instellingen-heating-start-stop',null],['Noodbedrijf','mdi:alert','/openamber-display/instellingen-heating-noodbedrijf',null],['Beveiliging','mdi:shield-check','/openamber-display/instellingen-heating-beveiliging',null]]});
 
         })());
         ]]]
@@ -3057,6 +3281,26 @@ views:
 
         })());
         ]]]
+- title: Instellingen – Beveiliging
+  path: instellingen-heating-beveiliging
+  icon: mdi:cog-outline
+  type: panel
+  background: '#0A2747'
+  subview: true
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: instellingen
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        return variables.oa.SETP({t:'Beveiliging',b:'/openamber-display/instellingen-heating',c:'Verwarmen',rows:[['num','Maximale aanvoertemperatuur zone 1','Harde grens, bijv. om vloerverwarming te beschermen','number.zentrale_openamber_maximale_aanvoertemperatuur_zone_1'],['num','Maximale aanvoertemperatuur zone 2','Harde grens voor de aanvoer van zone 2','number.zentrale_openamber_maximale_aanvoertemperatuur_zone_2']]});
+
+        })());
+        ]]]
 - title: Instellingen – Koelen
   path: instellingen-cooling
   icon: mdi:cog-outline
@@ -3133,7 +3377,7 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Tapwater',b:'/openamber-display/instellingen',c:'Instellingen',tiles:[['Algemeen','mdi:cog-outline','/openamber-display/instellingen-dhw-algemeen',null],['Schema','mdi:calendar-clock','/openamber-display/instellingen-dhw-schema',null],['Legionella','mdi:bacteria','/openamber-display/instellingen-dhw-legionella',null],['Winter','mdi:snowflake-thermometer','/openamber-display/instellingen-dhw-winter',null]]});
+        return variables.oa.SETP({t:'Tapwater',b:'/openamber-display/instellingen',c:'Instellingen',tiles:[['Algemeen','mdi:cog-outline','/openamber-display/instellingen-dhw-algemeen',null],['Schema','mdi:calendar-clock','/openamber-display/instellingen-dhw-schema',null],['Legionella','mdi:bacteria','/openamber-display/instellingen-dhw-legionella',null],['Winter','mdi:snowflake-thermometer','/openamber-display/instellingen-dhw-winter',null],['Ontdooien','mdi:snowflake-melt','/openamber-display/instellingen-dhw-ontdooien',null]]});
 
         })());
         ]]]
@@ -3214,6 +3458,26 @@ views:
         return variables.oa.TR((() => {
 
         return variables.oa.SETP({t:'Winter',b:'/openamber-display/instellingen-dhw',c:'Tapwater',rows:[['sel','Wintervermogen','Max compressorvermogen in wintermodus','select.openamber_tapwater_wintervermogen'],['num','Wintertemperatuurdrempel','Buitentemperatuur waaronder wintermodus actief','number.openamber_buitentemperatuur_tapwater_winter_vermogen']]});
+
+        })());
+        ]]]
+- title: Instellingen – Ontdooien
+  path: instellingen-dhw-ontdooien
+  icon: mdi:cog-outline
+  type: panel
+  background: '#0A2747'
+  subview: true
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: instellingen
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        return variables.oa.SETP({t:'Ontdooien',b:'/openamber-display/instellingen-dhw',c:'Tapwater',rows:[['sw','Ontdooien via tapwatervat','Alleen als het cv-water te koud is om op te ontdooien','switch.zentrale_openamber_ontdooien_via_tapwatervat']]});
 
         })());
         ]]]
@@ -3413,7 +3677,7 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Geavanceerd',b:'/openamber-display/instellingen',c:'Instellingen',tiles:[['PID-regeling','mdi:chart-line','/openamber-display/instellingen-advanced-pid',null],['Bodemplaat-<br>verwarming','mdi:radiator','/openamber-display/instellingen-advanced-bodemplaat',null],['Defrost','mdi:snowflake-melt','/openamber-display/instellingen-advanced-defrost',null],['Defrost start-<br>temperaturen','mdi:snowflake-thermometer','/openamber-display/instellingen-advanced-defrost-temps',null],['Compressor','mdi:speedometer','/openamber-display/instellingen-advanced-compressor',null],['Ventilator','mdi:fan','/openamber-display/instellingen-advanced-fan',null]]});
+        return variables.oa.SETP({t:'Geavanceerd',b:'/openamber-display/instellingen',c:'Instellingen',tiles:[['PID-regeling','mdi:chart-line','/openamber-display/instellingen-advanced-pid',null],['Bodemplaat-<br>verwarming','mdi:radiator','/openamber-display/instellingen-advanced-bodemplaat',null],['Defrost','mdi:snowflake-melt','/openamber-display/instellingen-advanced-defrost',null],['Compressor','mdi:speedometer','/openamber-display/instellingen-advanced-compressor',null],['Ventilator','mdi:fan','/openamber-display/instellingen-advanced-fan',null]]});
 
         })());
         ]]]
@@ -3573,7 +3837,96 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Defrost',b:'/openamber-display/instellingen-advanced',c:'Geavanceerd',rows:[['note','Let op: experimentele instellingen. Wijzigingen worden niet opgeslagen en na een power cycle teruggezet naar standaard.'],['num','Exit defrost temperatuur','Defrost stoptemperatuur',null],['num','Maximale ontdooitijd','Maximum duur van een defrost-cyclus',null]]});
+        const oaMode = variables.oa.st('select.zentrale_openamber_defrost_controle') === 'OpenAmber';
+        const B = '/openamber-display/instellingen-advanced-defrost';
+        return variables.oa.SETP({t:'Defrost',b:'/openamber-display/instellingen-advanced',c:'Geavanceerd',tiles:[['Algemeen','mdi:cog-outline',B + '-algemeen',null]].concat(oaMode ? [['Lucht-<br>vochtigheid','mdi:water',B + '-vocht',null],['Status','mdi:list-status',B + '-status',null]] : [['Start-<br>temperaturen unit','mdi:thermometer',B + '-temps',null],['Einde defrost','mdi:snowflake-melt',B + '-einde',null]])});
+
+        })());
+        ]]]
+- title: 'Instellingen – Defrost: algemeen'
+  path: instellingen-advanced-defrost-algemeen
+  icon: mdi:cog-outline
+  type: panel
+  background: '#0A2747'
+  subview: true
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: instellingen
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        const oaMode = variables.oa.st('select.zentrale_openamber_defrost_controle') === 'OpenAmber';
+        return variables.oa.SETP({t:'Defrost: algemeen',b:'/openamber-display/instellingen-advanced-defrost',c:'Defrost',rows:[['sel','Defrost controle','Wie bepaalt wanneer er ontdooid wordt','select.zentrale_openamber_defrost_controle',220,['OpenAmber','De buitenunit regelt de defrosts dan niet meer zelf: OpenAmber bepaalt wanneer er ontdooid wordt.']]].concat(oaMode ? [['num','Minimaal interval','Draaitijd tussen twee defrosts','number.zentrale_openamber_defrost_minimaal_interval'],['sel','Bron buitenvochtigheid','Bluetooth-sensor of extern','select.zentrale_openamber_luchtvochtigheid_buiten_bron']] : [])});
+
+        })());
+        ]]]
+- title: 'Instellingen – Defrost: luchtvochtigheid'
+  path: instellingen-advanced-defrost-vocht
+  icon: mdi:cog-outline
+  type: panel
+  background: '#0A2747'
+  subview: true
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: instellingen
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        const {st, has} = variables.oa;
+        const h = 'sensor.zentrale_openamber_luchtvochtigheid_buiten', ice = parseFloat(st('sensor.zentrale_openamber_defrost_ijsteller'));
+        return variables.oa.SETP({t:'Defrost: luchtvochtigheid',b:'/openamber-display/instellingen-advanced-defrost',c:'Defrost',rows:[['txt','Buitenvochtigheid','Huidige meting van de gekozen sensor',has(h) ? Math.round(parseFloat(st(h))) + '%' : 'Geen meting',h],['num','Drempel ijsteller','Ontdooien bij zoveel ijsaangroei (0 = uit)','number.zentrale_openamber_defrost_drempel_ijsteller'],['num','Grens Tp ijsteller','IJsteller telt alleen als Tp hieronder komt','number.zentrale_openamber_defrost_ijsteller_grens_tp'],['txt','IJsteller','IJsaangroei sinds de laatste defrost',isNaN(ice) ? '-' : ice.toFixed(0) + ' Pa·h','sensor.zentrale_openamber_defrost_ijsteller']]});
+
+        })());
+        ]]]
+- title: 'Instellingen – Defrost: status'
+  path: instellingen-advanced-defrost-status
+  icon: mdi:cog-outline
+  type: panel
+  background: '#0A2747'
+  subview: true
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: instellingen
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        const {st, has, L} = variables.oa;
+        const tx = (s) => { const a = L(s); const i = s.indexOf(': '); return a !== s || i < 0 ? a : L(s.slice(0, i)) + s.slice(i); };
+        const n = (e, d) => { const v = parseFloat(st(e)); return isNaN(v) ? d : Math.floor(v); };
+        const d = n('sensor.zentrale_openamber_defrost_laatste_defrostduur', null);
+        return variables.oa.SETP({t:'Defrost: status',b:'/openamber-display/instellingen-advanced-defrost',c:'Defrost',rows:[['txt','Status',(has('sensor.zentrale_openamber_defrost_status') ? tx(st('sensor.zentrale_openamber_defrost_status')) : '-') + '<br>' + (has('sensor.zentrale_openamber_defrost_laatste_trigger') ? tx(st('sensor.zentrale_openamber_defrost_laatste_trigger')) : 'Nog geen trigger'),''],['txt','Draaitijd / interval','Compressor-draaitijd sinds defrost',`${n('sensor.zentrale_openamber_defrost_draaitijd_sinds_defrost', 0)} / ${n('sensor.zentrale_openamber_defrost_interval', 35)} min`,'sensor.zentrale_openamber_defrost_draaitijd_sinds_defrost'],['txt','Laatste defrostduur','Heet gas op de spoel, zonder voorfase',d === null ? '-' : `${Math.floor(d / 60)}:${String(d % 60).padStart(2, '0')} min`,'sensor.zentrale_openamber_defrost_laatste_defrostduur'],['note','Defrost forceren kan alleen op het display zelf: de firmware geeft die knop niet door aan Home Assistant.']]});
+
+        })());
+        ]]]
+- title: Instellingen – Einde defrost
+  path: instellingen-advanced-defrost-einde
+  icon: mdi:cog-outline
+  type: panel
+  background: '#0A2747'
+  subview: true
+  cards:
+  - type: custom:button-card
+    template: oa_screen
+    variables:
+      tab: instellingen
+    custom_fields:
+      body: |-
+        [[[
+        return variables.oa.TR((() => {
+
+        return variables.oa.SETP({t:'Einde defrost',b:'/openamber-display/instellingen-advanced-defrost',c:'Defrost',rows:[['note','Let op: experimentele instellingen. Wijzigingen worden niet opgeslagen en na een power cycle teruggezet naar standaard.'],['num','Exit defrost temperatuur','Defrost stoptemperatuur',null],['num','Maximale ontdooitijd','Maximum duur van een defrost-cyclus',null]]});
 
         })());
         ]]]
@@ -3593,7 +3946,7 @@ views:
         [[[
         return variables.oa.TR((() => {
 
-        return variables.oa.SETP({t:'Defrost starttemperaturen',b:'/openamber-display/instellingen-advanced',c:'Geavanceerd',rows:[['num','Defrost starttemperatuur 1','Spoeltemperatuur bij buitentemp. vanaf 3°C',null],['num','Defrost starttemperatuur 2','Spoeltemperatuur bij buitentemp. -3 tot 3°C',null],['num','Defrost starttemperatuur 3','Spoeltemperatuur bij buitentemp. -10 tot -3°C',null],['num','Defrost starttemperatuur 4','Spoeltemperatuur bij buitentemp. onder -10°C',null]]});
+        return variables.oa.SETP({t:'Defrost starttemperaturen',b:'/openamber-display/instellingen-advanced-defrost',c:'Defrost',rows:[['num','Defrost starttemperatuur 1','Spoeltemperatuur bij buitentemp. vanaf 3°C',null],['num','Defrost starttemperatuur 2','Spoeltemperatuur bij buitentemp. -3 tot 3°C',null],['num','Defrost starttemperatuur 3','Spoeltemperatuur bij buitentemp. -10 tot -3°C',null],['num','Defrost starttemperatuur 4','Spoeltemperatuur bij buitentemp. onder -10°C',null]]});
 
         })());
         ]]]
@@ -3810,7 +4163,7 @@ views:
         const tbl = (title, rows) => `<div style="background:#fff;border:${S(1)} solid #D5DEE9;border-radius:${S(14)};padding:${S(9)} ${S(18)} ${S(12)}"><div style="font-size:${S(20)};color:#6B7280;margin-bottom:${S(6)}">${title}</div>` +
           rows.map((r) => `<div ${r[2] ? `onclick="event.stopPropagation();${MI(r[2])}"` : ''} style="display:flex;font-size:${S(22)};color:${DARK};padding:${S(4)} 0;${r[2] ? 'cursor:pointer;pointer-events:auto' : ''}"><div style="width:44%">${r[0]}</div><div style="width:56%">${r[1]}</div></div>`).join('') + `</div>`;
         const left = tbl('Geheugen', [['Heap vrij', kb('sensor.zentrale_openamber_heap_free'), 'sensor.zentrale_openamber_heap_free'], ['Heap frag.', pc('sensor.zentrale_openamber_heap_fragmentation'), 'sensor.zentrale_openamber_heap_fragmentation'], ['Heap max', kb('sensor.zentrale_openamber_heap_max_block'), 'sensor.zentrale_openamber_heap_max_block'], ['PSRAM vrij', kb('sensor.zentrale_openamber_free_psram'), 'sensor.zentrale_openamber_free_psram']]);
-        const right = tbl('Runtime', [['OpenAmber', u && u.attributes.installed_version ? u.attributes.installed_version : '-', null], ['Uptime', upt, 'sensor.openamber_uptime']]) +
+        const right = tbl('Runtime', [['OpenAmber', u && u.attributes.installed_version ? u.attributes.installed_version : '-', null], ['Uptime', upt, 'sensor.openamber_uptime'], ['Buitenunit fw', has('sensor.zentrale_openamber_buiten_unit_firmware_versie') ? st('sensor.zentrale_openamber_buiten_unit_firmware_versie') : '-', 'sensor.zentrale_openamber_buiten_unit_firmware_versie']]) +
           tbl('ESP', [['Chip', '-', null], ['Reset reason', '-', null]]);
         const body = `<div style="${pos(42, 152, 940, 360)}display:flex;gap:${S(18.8)};align-items:flex-start;text-align:left;white-space:normal"><div style="width:49%">${left}</div><div style="width:49%;display:flex;flex-direction:column;gap:${S(10)}">${right}</div></div>`;
         const hdr = header('Diagnostiek', '/openamber-display/systeem', 'Systeem').replace(`${pos(40, 76, 944, 60)}`, `${pos(42, 94, 940, 48)}`);
