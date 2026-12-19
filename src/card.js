@@ -2,7 +2,19 @@
 // for use inside any dashboard. Navigation between the pages stays inside the card.
 import { buildDashboard } from './strategy.js';
 
-const VERSION = '0.5.0';
+const VERSION = '0.5.1';
+
+// Same merge as button-card does for templates: objects are merged, lists are joined, the page wins.
+const isObj = (x) => x && typeof x === 'object';
+const merge = (a, b) => {
+  const r = { ...a };
+  for (const [k, v] of Object.entries(b)) {
+    if (Array.isArray(r[k]) && Array.isArray(v)) r[k] = [...r[k], ...v];
+    else if (isObj(r[k]) && isObj(v)) r[k] = merge(r[k], v);
+    else r[k] = v;
+  }
+  return r;
+};
 
 // button-card templates live in the dashboard config, which a card in someone else's dashboard
 // does not have: merge the template into every page instead.
@@ -10,12 +22,7 @@ const inline = (card, templates) => {
   const t = templates[card.template];
   if (!t) return card;
   const { template, ...rest } = card;
-  return {
-    ...t, ...rest,
-    variables: { ...(t.variables || {}), ...(rest.variables || {}) },
-    custom_fields: { ...(t.custom_fields || {}), ...(rest.custom_fields || {}) },
-    styles: { ...(t.styles || {}), ...(rest.styles || {}) },
-  };
+  return merge(t, rest);
 };
 
 class OpenAmberDisplayCard extends HTMLElement {
